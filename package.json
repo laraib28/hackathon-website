@@ -25,7 +25,7 @@
     "dotenv": "^16.4.7",
     "embla-carousel-react": "^8.5.1",
     "lucide-react": "^0.468.0",
-    "next": "^15.1.5",
+    "next": "15.1.11",
     "next-sanity": "^9.8.39",
     "node-fetch": "^3.3.2",
     "package-name": "^0.1.0",
